@@ -1,0 +1,19 @@
+# nonprofit-faq-suggester
+
+> Typed Python FAQ suggestions for nonprofit support questions.
+
+## What this repository proves
+
+User outcome: A compact typed service that ranks donor, volunteer, and campaign FAQ answers.
+Use case: nonprofit faq suggestions
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: embeddings, vector.query, ai.rerank
+Runnable entry points: see README.md
+Verification sources: `tests/__init__.py`, `tests/test_faq_suggester.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
